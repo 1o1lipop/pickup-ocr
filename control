@@ -1,0 +1,9 @@
+Package: com.yourname.pickupocr
+Name: PickupOCR
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Description: 截屏识别快递取件码，悬浮窗待取件管理
+Maintainer: yourname
+Author: yourname
+Section: Tweaks
+Depends: mobilesubstrate
